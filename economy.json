@@ -14,5 +14,5 @@
   "mossPrice": 500,
   "frostPrice": 450,
   "blossomPrice": 450,
-  "betweenLevelAds": false
+  "betweenLevelAds": true
 }
